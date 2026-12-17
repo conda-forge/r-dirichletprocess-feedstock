@@ -3,7 +3,7 @@
 
 package:
   name: r-dirichletprocess
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 925d5d292afabe77d24c277819d4ae7b743437a3dee2ae80bafb4a5a2a03a0ac
 
 build:
-  number: 2
+  number: 3
   noarch: generic
   rpaths:
     - lib/R/lib/
